@@ -3,7 +3,7 @@ title: Butter bell
 date: 2026-09-22
 clay: chocolate
 
-stock: 1
+stock: 0
 size: [4,5,5]
 
 gallery:

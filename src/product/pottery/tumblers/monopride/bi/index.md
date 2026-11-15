@@ -4,7 +4,7 @@ sub: pink & lavender & blue
 date: 2026-04-01
 clay: ironstone
 
-stock: 2
+stock: 1
 restock: true
 
 gallery:
