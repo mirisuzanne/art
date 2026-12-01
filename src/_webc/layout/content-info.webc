@@ -1,8 +1,22 @@
 <footer id="contentinfo">
-  <template webc:type="11ty" 11ty:type="md">
-    Keep an eye on me
-    using modern
-    [rss](/feed.rss) or [email](https://buttondown.com/MiaCulpa)
-    surveillance techniques.
-  </template>
+  <p>
+    Copyright (c) <strong>Miriam Suzanne</strong>,
+    <time @text="new Date().getFullYear()"></time>
+  </p>
+  <ul>
+    <li>
+      <a href="/contact/">Contact me</a>
+      from <strong>This Website</strong>
+    </li>
+    <li webc:for="link of $data.social">
+      <a :href="link.url" rel="me" @text="link.name"></a>
+      on <strong @text="link.on"></strong>
+    </li>
+    <li>
+      <a href="https://buttondown.com/MiaCulpa">
+        Mia Culpa
+      </a>
+      in <strong>Your Inbox</strong>
+    </li>
+  </ul>
 </footer>

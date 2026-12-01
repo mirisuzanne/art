@@ -6,30 +6,13 @@ css:
 nav:
   requests: '/commission/'
   about: '/about/'
+  contact: '/contact/'
 ---
 
 <shop-keep></shop-keep>
 <site-banner></site-banner>
 <main id="main" data-prose @raw="this.content"></main>
-
-<footer id="contentinfo">
-  <p>
-    Copyright (c) <strong>Miriam Suzanne</strong>,
-    <time @text="new Date().getFullYear()"></time>
-  </p>
-  <ul>
-    <li webc:for="link of this.social">
-      <a :href="link.url" rel="me" @text="link.name"></a>
-      on <strong @text="link.on"></strong>
-    </li>
-    <li>
-      <a href="https://buttondown.com/MiaCulpa">
-        Mia Culpa
-      </a>
-      in <strong>Your Inbox</strong>
-    </li>
-  </ul>
-</footer>
+<content-info></content-info>
 
 <link
   rel="stylesheet"

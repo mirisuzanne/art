@@ -1,0 +1,11 @@
+---
+title: Contact me
+---
+
+<p>
+  Drop me a line
+  to say hi,
+  or ask any questions you have!
+</p>
+
+<contact-form></contact-form>

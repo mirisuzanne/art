@@ -1,0 +1,21 @@
+<form
+  name="contact"
+  method="POST"
+  data-netlify="true"
+  action="/contact/thanks/"
+  data-prose
+>
+  <form-field>
+    <label for="checkout-name">Name</label>
+    <input type="text" name="name" id="checkout-name" autocomplete="name">
+  </form-field>
+  <form-field>
+    <label for="checkout-name">Email</label>
+    <input type="text" name="email" id="checkout-email" autocomplete="email">
+  </form-field>
+  <form-field>
+    <label for="checkout-message">Message</label>
+    <textarea name="message" id="checkout-message"></textarea>
+  </form-field>
+  <button type="submit">Send</button>
+</form>
