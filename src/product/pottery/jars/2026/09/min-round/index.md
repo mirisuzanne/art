@@ -5,7 +5,7 @@ clay: frost
 
 price: 45
 size: [3,3.5,3.5]
-stock: 1
+stock: 0
 
 gallery:
 - image: ./P1020755.jpg

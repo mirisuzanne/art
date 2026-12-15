@@ -4,7 +4,7 @@ sub: orange & coral & white & violet & rose
 date: 2026-04-01
 clay: ironstone
 
-stock: 2
+stock: 3
 restock: true
 
 gallery:

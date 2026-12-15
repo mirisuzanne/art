@@ -5,7 +5,7 @@ clay: mix
 
 price: 40
 size: [3.5,3.75,5.5]
-stock: 3
+stock: 1
 
 gallery:
 - image: ./P1020571.jpg

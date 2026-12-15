@@ -5,7 +5,7 @@ clay: chocolate
 
 price: 60
 size: [4,4.5,4.5]
-stock: 1
+stock: 0
 
 gallery:
 - image: ./P1020845.jpg

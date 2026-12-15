@@ -1,7 +1,7 @@
 ---
 date: 2026-10-14
 
-stock: 1
+stock: 0
 
 gallery:
 - image: ./P1020964.jpg

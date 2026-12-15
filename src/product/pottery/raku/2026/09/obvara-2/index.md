@@ -2,7 +2,7 @@
 title: Obvara raku vase
 date: 2026-09-26
 
-stock: 1
+stock: 0
 
 summary: |
   The obvara raku process

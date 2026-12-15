@@ -5,14 +5,12 @@ clay: mix
 
 price: 30
 size: [3.5,3,3]
-restock: true
 
 gallery:
 - image: ./P1020285.jpg
   alt: >
     A stack of small ceramic tumblers,
-    perfect for a cup of tea,
-    or cortado.
+    perfect for a cup of tea.
     They're made from gray-brown speckled clay,
     with an inset foot ring and slightly rounded base
     that flares out,

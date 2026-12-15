@@ -4,7 +4,7 @@ sub: red & orange & yellow & green & blue & violet
 date: 2026-04-01
 clay: ironstone
 
-stock: 2
+stock: 4
 restock: true
 
 gallery:

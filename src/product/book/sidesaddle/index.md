@@ -3,7 +3,7 @@ title: Riding SideSaddle* (a novel)
 date: 2015-05-01
 tags: [riding sidesaddle]
 
-stock: 15
+stock: 1
 size: [5.25,3.25,3.25]
 price: 25
 

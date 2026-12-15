@@ -1,7 +1,7 @@
 ---
 date: 2026-09-22
 
-stock: 1
+stock: 0
 size: [7.75,4.5,4.5]
 
 gallery:

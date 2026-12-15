@@ -3,7 +3,7 @@ title: Lantern jar
 date: 2026-06-12
 clay: kota
 
-stock: 1
+stock: 0
 size: [6.5,5,5]
 
 gallery:

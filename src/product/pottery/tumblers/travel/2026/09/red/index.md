@@ -3,7 +3,7 @@ title: Travel tumbler
 date: 2026-08-31
 clay: bmx
 
-stock: 1
+stock: 0
 size: [6,3.5,3.5]
 
 gallery:

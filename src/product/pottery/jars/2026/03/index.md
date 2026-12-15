@@ -1,5 +1,5 @@
 ---
-title: Secret stash jar
+title: Small jar
 date: 2026-03-15
 clay: mix
 
