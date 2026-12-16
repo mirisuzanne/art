@@ -1,5 +1,5 @@
 ---
-title: Blue speckled tumblers
+title: Red speckled tumblers
 date: 2026-11-04
 stock: 1
 gallery:
