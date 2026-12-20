@@ -37,9 +37,14 @@
         webc:if="item.data.price"
         @text="`$${item.data.price}`"
       ></product-price>
+
       <product-flag
-        webc:if="reStock(item.data)"
-        @text="item.data.flag || 'made to order'"
+      webc:if="reStock(item.data)"
+      @text="item.data.flag || 'made to order'"
+      ></product-flag>
+      <product-flag
+        webc:elseif="lowStock(item.data)"
+        @text="item.data.flag || `${item.data.stock} in stock`"
       ></product-flag>
       <product-flag
         webc:elseif="!inStock(item.data)"

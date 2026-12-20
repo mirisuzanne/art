@@ -1,4 +1,5 @@
 const inStock = (data) => data.stock && data.stock !== 0;
+const lowStock = (data) => data.restock && data.stock <= 3;
 const reStock = (data) => data.restock && !inStock(data);
 const showStock = (data) => inStock(data) || reStock(data) || data.feature;
 const isSecond = (data) => data.flag?.includes('second');
@@ -13,6 +14,7 @@ const sortByStock = (collection) => collection
 export default function (eleventyConfig) {
   eleventyConfig.addFilter('inStock', inStock);
   eleventyConfig.addFilter('reStock', reStock);
+  eleventyConfig.addFilter('lowStock', lowStock);
   eleventyConfig.addFilter('showStock', showStock);
   eleventyConfig.addFilter('isSecond', isSecond);
   eleventyConfig.addFilter('sortByStock', sortByStock);

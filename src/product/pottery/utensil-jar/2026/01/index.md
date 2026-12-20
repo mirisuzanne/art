@@ -5,7 +5,7 @@ clay: kota
 
 price: 60
 size: [6,5.5,5.5]
-stock: 1
+stock: 0
 
 gallery:
 - image: ./P1020939.jpg

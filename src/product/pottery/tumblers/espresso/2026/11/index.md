@@ -1,5 +1,5 @@
 ---
-title: Espresso/shot glasses
+title: Espresso/sake cups
 date: 2026-11-04
 clay: bmx
 

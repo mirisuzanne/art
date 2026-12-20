@@ -6,7 +6,7 @@ clay: bmx
 price: 40
 size: [6,6,3]
 lb: 0.8
-stock: 1
+stock: 0
 restock: true
 
 gallery:

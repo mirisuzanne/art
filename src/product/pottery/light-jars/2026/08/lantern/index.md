@@ -2,7 +2,7 @@
 title: Lantern jar
 date: 2026-08-11
 
-stock: 1
+stock: 0
 size: [7,4.5,4.5]
 
 gallery:
