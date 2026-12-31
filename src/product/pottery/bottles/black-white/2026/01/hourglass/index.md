@@ -6,7 +6,6 @@ stock: 0
 gallery:
 
 - image: ./P1020854.jpg
-  option: 1
   alt: >
     Bottle with a cinched waist
     with clean angles.

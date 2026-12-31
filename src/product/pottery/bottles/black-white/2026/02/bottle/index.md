@@ -5,7 +5,6 @@ stock: 1
 
 gallery:
 - image: ./P1020925.jpg
-  option: 2
   alt: >
     Cylindrical bottle,
     slightly wider at the shoulder than the base.

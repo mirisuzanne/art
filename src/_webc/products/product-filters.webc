@@ -20,9 +20,7 @@
     :@stock-data="this.stockData"
   >
     <button
-      @attributes="({
-        'aria-pressed': !stockData.stock,
-      })"
+      aria-pressed="true"
     >made to order</button>
   </switch-control>
 

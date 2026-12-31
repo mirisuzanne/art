@@ -16,7 +16,7 @@ tags:
       <dd webc:if="reStock($data)">made to order</dd>
       <dd
         webc:elseif="inStock($data)"
-        @text="`${this.stock} in stock`"
+        @text="`${this.stock} in stock (details vary between pieces)`"
       ></dd>
       <dd webc:else><strong>Sold</strong></dd>
     </div>

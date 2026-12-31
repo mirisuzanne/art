@@ -1,5 +1,5 @@
 const inStock = (data) => data.stock && data.stock !== 0;
-const lowStock = (data) => data.restock && data.stock <= 3;
+const lowStock = (data) => (data.restock || data['low-stock']) && data.stock < 3;
 const reStock = (data) => data.restock && !inStock(data);
 const showStock = (data) => inStock(data) || reStock(data) || data.feature;
 const isSecond = (data) => data.flag?.includes('second');
