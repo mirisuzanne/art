@@ -13,10 +13,12 @@ tags:
   <dl>
     <div>
       <dt>stock</dt>
-      <dd webc:if="reStock($data)">made to order</dd>
+      <dd webc:if="reStock($data)">
+        made to order (details vary)
+      </dd>
       <dd
         webc:elseif="inStock($data)"
-        @text="`${this.stock} in stock (details vary between pieces)`"
+        @text="`${this.stock} in stock (details vary)`"
       ></dd>
       <dd webc:else><strong>Sold</strong></dd>
     </div>
